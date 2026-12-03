@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "CUCINAはるの 銀座 イタリアン",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "11:30-14:00, 17:30-22:30",
+      "火曜日の営業時間": "11:30-14:00, 17:30-22:30",
+      "水曜日の営業時間": "11:30-14:00, 17:30-22:30",
+      "木曜日の営業時間": "11:30-14:00, 17:30-22:30",
+      "金曜日の営業時間": "11:30-14:00, 17:30-22:30",
+      "土曜日の営業時間": "11:30-14:00, 17:30-22:30"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=13616960847987400536"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=13616960847987400536",
+    "https://www.tablecheck.com/ja/caviar-haruno",
+    "https://www.tablecheck.com/ja/shops/caviar-haruno/reserve"
+  ],
+  "photoSource": {
+    "folder": "1aLkeAN179YsNCVbpFubp9NoNMNX8GQJ5",
+    "hero": {
+      "driveId": "1oiS3xT4DX4gfregvS0K35vLv2qyO6UjM",
+      "title": "IMG_4654.JPG",
+      "width": 640,
+      "height": 480
+    },
+    "detail": {
+      "driveId": "1X1qbsC3jB3coUIN3KvW3I0c9kSWVX8q_",
+      "title": "IMG_4656.PNG",
+      "width": 1179,
+      "height": 1184
+    }
+  },
+  "omissions": [
+    "投稿に六本木駅7番30秒の誤情報混入、削除し銀座アクセスに訂正。",
+    "ランチ通常プランは12/23〜27等の除外期間あり、予約先で確認する表記。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
